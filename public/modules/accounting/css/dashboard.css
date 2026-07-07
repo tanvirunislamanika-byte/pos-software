@@ -1,0 +1,193 @@
+﻿.accounting-dashboard,
+.accounting-dashboard-polish.content,
+.accounting-dashboard-polish {
+    padding-top: 18px;
+    padding-bottom: 24px;
+}
+
+.accounting-dashboard .dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.accounting-dashboard .dashboard-title,
+.accounting-dashboard-polish .content-header h1 {
+    margin: 0;
+    color: #111827;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.accounting-dashboard .dashboard-subtitle {
+    margin-top: 4px;
+    color: #6b7280;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.accounting-dashboard #dashboard_date_filter {
+    min-height: 40px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    box-shadow: none;
+    font-weight: 600;
+}
+
+.accounting-dashboard .dashboard-card,
+.accounting-dashboard-polish .box,
+.accounting-dashboard-polish .dashboard-card,
+.accounting-dashboard-polish .box-primary {
+    margin-bottom: 18px;
+    border: 1px solid #e5e7eb;
+    border-top: 0;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+}
+
+.accounting-dashboard .dashboard-card-header,
+.accounting-dashboard-polish .box-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 18px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.accounting-dashboard .dashboard-card-title,
+.accounting-dashboard-polish .box-title {
+    margin: 0;
+    color: #111827;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.accounting-dashboard .dashboard-card-body,
+.accounting-dashboard-polish .box-body {
+    padding: 18px;
+}
+
+.accounting-dashboard .overview-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.38fr) minmax(320px, 0.62fr);
+    gap: 18px;
+    align-items: stretch;
+}
+
+.accounting-dashboard .overview-table-wrap,
+.accounting-dashboard .chart-panel {
+    min-height: 100%;
+    border: 1px solid #eef2f7;
+    border-radius: 8px;
+    background: #fbfdff;
+    padding: 14px;
+}
+
+.accounting-dashboard .overview-table {
+    margin-bottom: 0;
+    background: #ffffff;
+    border: 0;
+}
+
+.accounting-dashboard .overview-table > thead > tr > th,
+.accounting-dashboard-polish table.table > thead > tr > th {
+    border-bottom: 1px solid #e5e7eb;
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.accounting-dashboard .overview-table > tbody > tr > td {
+    border-top: 1px solid #f3f4f6;
+    color: #111827;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+.accounting-dashboard .overview-table .amount-cell {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.accounting-dashboard .chart-panel {
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.accounting-dashboard .chart-panel > div,
+.accounting-dashboard .chart-panel canvas,
+.accounting-dashboard .chart-card .dashboard-card-body > div,
+.accounting-dashboard .chart-card .dashboard-card-body canvas,
+.accounting-dashboard-polish canvas {
+    max-width: 100%;
+}
+
+.accounting-dashboard .chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.accounting-dashboard .chart-card .dashboard-card-body {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.accounting-dashboard-polish .small-box {
+    min-height: 128px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+}
+
+.accounting-dashboard-polish .small-box .inner {
+    padding: 18px;
+}
+
+.accounting-dashboard-polish .small-box h4 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    line-height: 1.1;
+}
+
+.accounting-dashboard-polish .small-box p {
+    min-height: 34px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.accounting-dashboard-polish .small-box .icon {
+    top: 12px;
+    right: 14px;
+    opacity: 0.22;
+}
+
+.accounting-dashboard-polish .small-box .small-box-footer {
+    padding: 9px 12px;
+    font-weight: 600;
+}
+
+@media (max-width: 991px) {
+    .accounting-dashboard .dashboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .accounting-dashboard .overview-grid,
+    .accounting-dashboard .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
